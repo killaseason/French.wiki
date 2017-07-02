@@ -1,6 +1,6 @@
-Welcome to the French wiki!
-
-Use cases:
+Welcome to the French wiki!<br>
+<br>
+Use cases:<br>
 1 - Return mentions of a particular company in all/subset of the universe of SEC filings, e.g.,
 -- company of interest
 -- subsidiary of interest
